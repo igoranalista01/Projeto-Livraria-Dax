@@ -1,0 +1,25 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Vendas","InfoVendas","Produtos","Vendedores","Fonte Dados"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Vendas
+ref table DateTableTemplate_24672f00-8168-46c5-8597-16cfc84cecf7
+ref table InfoVendas
+ref table Produtos
+ref table Vendedores
+ref table Medidas
+ref table 'Tabela Calendário'
+ref table LocalDateTable_a92fecd6-52d4-47dc-80db-54918cdc5bce
+
+ref cultureInfo pt-BR
+

@@ -1,0 +1,2742 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "venda": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "venda.numero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas",
+			          "ConceptualProperty": "Numero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "numero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "venda.codigo_do_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas",
+			          "ConceptualProperty": "Codigo do produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "codigo do produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "venda.quantidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas",
+			          "ConceptualProperty": "Quantidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "venda.preco_calculado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas",
+			          "ConceptualProperty": "Preco Calculado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "preco calculado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "venda.custo_calculado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendas",
+			          "ConceptualProperty": "Custo Calculado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo calculado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "info venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "InfoVendas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.matricula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "ConceptualProperty": "Matricula"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "matricula": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "ConceptualProperty": "Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "info_venda.data.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "VariationSource": "Data",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.data.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "VariationSource": "Data",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.data.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "VariationSource": "Data",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.data.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "VariationSource": "Data",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.data.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "VariationSource": "Data",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.numero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "ConceptualProperty": "Numero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "info_venda.imposto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "InfoVendas",
+			          "ConceptualProperty": "Imposto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "imposto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.codigo_do_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Codigo do produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "codigo do produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.nome_do_produto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Nome do produto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome do produto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.categoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Categoria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "categoria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.tipo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Tipo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.preco": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Preco"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "preco": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.custo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Custo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "custo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.desconto_preco": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Desconto Preco"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "desconto preco": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "produto.desconto_preco_funcao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Produtos",
+			          "ConceptualProperty": "Desconto Preco Funcao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "desconto preco funcao": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vendedore": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendedores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vendedore": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vendedore.matricula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendedores",
+			          "ConceptualProperty": "Matricula"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "matricula": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vendedore.nome": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendedores",
+			          "ConceptualProperty": "Nome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "vendedore.percentual_comissao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Vendedores",
+			          "ConceptualProperty": "Percentual Comissao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "percentual comissao": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.column": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Column"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "column": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pilaster": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pillar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "post": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "pole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "buttress": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "underpinning": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contribution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "margem percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "margem pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "medida.vendas_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Vendas Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vendas total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "venda aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "venda overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.receita_liquida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Receita Liquida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "receita liquida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.vendas_ebook": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Vendas Big Data"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Margem Ebook % =": {
+			            "LastModified": "2026-11-17T23:51:17.719Z"
+			          }
+			        },
+			        {
+			          "DIVIDE([Margem Ebook]": {
+			            "LastModified": "2026-11-17T23:51:17.719Z"
+			          }
+			        },
+			        {
+			          "[Vendas Ebook]": {
+			            "LastModified": "2026-11-17T23:51:17.719Z"
+			          }
+			        },
+			        {
+			          "0)": {
+			            "LastModified": "2026-11-17T23:51:17.719Z"
+			          }
+			        },
+			        {
+			          "vendas ebook": {
+			            "State": "Deleted",
+			            "LastModified": "2026-11-17T23:51:17.719Z"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem_ebook": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem Ebook"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem ebook": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem_ebook_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem Ebook %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem ebook %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "margem ebook percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "margem ebook pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "medida.vendas_ebook_ALL": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Vendas Ebook ALL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vendas ebook ALL": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem_ebook_ALL": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem Ebook ALL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem ebook ALL": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.margem_ebook__ALL": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "Margem Ebook % ALL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "margem ebook % ALL": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "margem ebook percentage all": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "margem ebook pct all": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "venda_has_quantidade": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "venda.quantidade": {
+			          "Target": {
+			            "Entity": "venda.quantidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "venda.quantidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_quantidades"
+			        }
+			      ]
+			    },
+			    "venda_has_preco_calculado": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "venda.preco_calculado": {
+			          "Target": {
+			            "Entity": "venda.preco_calculado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "venda.preco_calculado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_preco_calculados"
+			        }
+			      ]
+			    },
+			    "venda_has_custo_calculado": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "venda.custo_calculado": {
+			          "Target": {
+			            "Entity": "venda.custo_calculado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "venda.custo_calculado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_custo_calculados"
+			        }
+			      ]
+			    },
+			    "info_venda_has_data": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda": {
+			          "Target": {
+			            "Entity": "info_venda"
+			          }
+			        },
+			        "info_venda.data": {
+			          "Target": {
+			            "Entity": "info_venda.data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "info_venda_have_data"
+			        }
+			      ]
+			    },
+			    "info_venda_has_numero": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda": {
+			          "Target": {
+			            "Entity": "info_venda"
+			          }
+			        },
+			        "info_venda.numero": {
+			          "Target": {
+			            "Entity": "info_venda.numero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda"
+			            },
+			            "Object": {
+			              "Role": "info_venda.numero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "info_venda_have_numeros"
+			        }
+			      ]
+			    },
+			    "info_venda_has_imposto": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda": {
+			          "Target": {
+			            "Entity": "info_venda"
+			          }
+			        },
+			        "info_venda.imposto": {
+			          "Target": {
+			            "Entity": "info_venda.imposto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda"
+			            },
+			            "Object": {
+			              "Role": "info_venda.imposto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "info_venda_have_impostos"
+			        }
+			      ]
+			    },
+			    "produto_has_codigo_do_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.codigo_do_produto": {
+			          "Target": {
+			            "Entity": "produto.codigo_do_produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.codigo_do_produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_codigo_do_produtos"
+			        }
+			      ]
+			    },
+			    "produto_has_nome_do_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.nome_do_produto": {
+			          "Target": {
+			            "Entity": "produto.nome_do_produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.nome_do_produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_nome_do_produtos"
+			        }
+			      ]
+			    },
+			    "produto_has_categoria": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.categoria": {
+			          "Target": {
+			            "Entity": "produto.categoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.categoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_categorias"
+			        }
+			      ]
+			    },
+			    "produto_has_tipo": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.tipo": {
+			          "Target": {
+			            "Entity": "produto.tipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.tipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_tipos"
+			        }
+			      ]
+			    },
+			    "produto_has_preco": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.preco": {
+			          "Target": {
+			            "Entity": "produto.preco"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.preco"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_precos"
+			        }
+			      ]
+			    },
+			    "produto_has_custo": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.custo": {
+			          "Target": {
+			            "Entity": "produto.custo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.custo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_custos"
+			        }
+			      ]
+			    },
+			    "produto_has_desconto_preco": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.desconto_preco": {
+			          "Target": {
+			            "Entity": "produto.desconto_preco"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.desconto_preco"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_desconto_precos"
+			        }
+			      ]
+			    },
+			    "produto_has_desconto_preco_funcao": {
+			      "Binding": {
+			        "ConceptualEntity": "Produtos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        },
+			        "produto.desconto_preco_funcao": {
+			          "Target": {
+			            "Entity": "produto.desconto_preco_funcao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "produto.desconto_preco_funcao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_desconto_preco_funcaos"
+			        }
+			      ]
+			    },
+			    "vendedore_has_matricula": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vendedore": {
+			          "Target": {
+			            "Entity": "vendedore"
+			          }
+			        },
+			        "vendedore.matricula": {
+			          "Target": {
+			            "Entity": "vendedore.matricula"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vendedore"
+			            },
+			            "Object": {
+			              "Role": "vendedore.matricula"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vendedores_have_matriculas"
+			        }
+			      ]
+			    },
+			    "vendedore_has_nome": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vendedore": {
+			          "Target": {
+			            "Entity": "vendedore"
+			          }
+			        },
+			        "vendedore.nome": {
+			          "Target": {
+			            "Entity": "vendedore.nome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vendedore"
+			            },
+			            "Object": {
+			              "Role": "vendedore.nome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vendedores_have_nome"
+			        }
+			      ]
+			    },
+			    "vendedore_has_percentual_comissao": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendedores"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "vendedore": {
+			          "Target": {
+			            "Entity": "vendedore"
+			          }
+			        },
+			        "vendedore.percentual_comissao": {
+			          "Target": {
+			            "Entity": "vendedore.percentual_comissao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vendedore"
+			            },
+			            "Object": {
+			              "Role": "vendedore.percentual_comissao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vendedores_have_percentual_comissaos"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem_": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem_": {
+			          "Target": {
+			            "Entity": "medida.margem_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem_"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_vendas_total": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.vendas_total": {
+			          "Target": {
+			            "Entity": "medida.vendas_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.vendas_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_vendas_total"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem": {
+			          "Target": {
+			            "Entity": "medida.margem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_receita_liquida": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.receita_liquida": {
+			          "Target": {
+			            "Entity": "medida.receita_liquida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.receita_liquida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_receita_liquida"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_vendas_ebook": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.vendas_ebook": {
+			          "Target": {
+			            "Entity": "medida.vendas_ebook"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.vendas_ebook"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_vendas_ebook"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem_ebook": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem_ebook": {
+			          "Target": {
+			            "Entity": "medida.margem_ebook"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem_ebook"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem_ebook"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem_ebook_": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem_ebook_": {
+			          "Target": {
+			            "Entity": "medida.margem_ebook_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem_ebook_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem_ebook_"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_vendas_ebook_ALL": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.vendas_ebook_ALL": {
+			          "Target": {
+			            "Entity": "medida.vendas_ebook_ALL"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.vendas_ebook_ALL"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_vendas_ebook_ALL"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem_ebook_ALL": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem_ebook_ALL": {
+			          "Target": {
+			            "Entity": "medida.margem_ebook_ALL"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem_ebook_ALL"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem_ebook_ALL"
+			        }
+			      ]
+			    },
+			    "venda_has_medida_margem_ebook__ALL": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "medida.margem_ebook__ALL": {
+			          "Target": {
+			            "Entity": "medida.margem_ebook__ALL"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "medida.margem_ebook__ALL"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_margem_ebook__ALL"
+			        }
+			      ]
+			    },
+			    "venda_has_info_venda": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "info_venda": {
+			          "Target": {
+			            "Entity": "info_venda"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "info_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_info_venda"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda"
+			            },
+			            "Object": {
+			              "Role": "venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "info_venda_have_venda"
+			        }
+			      ]
+			    },
+			    "venda_has_produto": {
+			      "Binding": {
+			        "ConceptualEntity": "Vendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "venda": {
+			          "Target": {
+			            "Entity": "venda"
+			          }
+			        },
+			        "produto": {
+			          "Target": {
+			            "Entity": "produto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "venda"
+			            },
+			            "Object": {
+			              "Role": "produto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "venda_have_produtos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "produto"
+			            },
+			            "Object": {
+			              "Role": "venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "produtos_have_venda"
+			        }
+			      ]
+			    },
+			    "info_venda_has_vendedore": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda": {
+			          "Target": {
+			            "Entity": "info_venda"
+			          }
+			        },
+			        "vendedore": {
+			          "Target": {
+			            "Entity": "vendedore"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda"
+			            },
+			            "Object": {
+			              "Role": "vendedore"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "info_venda_have_vendedores"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "vendedore"
+			            },
+			            "Object": {
+			              "Role": "info_venda"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "vendedores_have_info_venda"
+			        }
+			      ]
+			    },
+			    "info_venda_data_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data": {
+			          "Target": {
+			            "Entity": "info_venda.data"
+			          }
+			        },
+			        "info_venda.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "info_venda.data.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "info_venda_data_hierarquia_de_data_has_info_venda_data_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "info_venda.data.hierarquia_de_data"
+			          }
+			        },
+			        "info_venda.data.ano": {
+			          "Target": {
+			            "Entity": "info_venda.data.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "info_venda_data_hierarquia_de_data_has_info_venda_data_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "info_venda.data.hierarquia_de_data"
+			          }
+			        },
+			        "info_venda.data.trimestre": {
+			          "Target": {
+			            "Entity": "info_venda.data.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "info_venda_data_hierarquia_de_data_has_info_venda_data_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "info_venda.data.hierarquia_de_data"
+			          }
+			        },
+			        "info_venda.data.mê": {
+			          "Target": {
+			            "Entity": "info_venda.data.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "info_venda_data_hierarquia_de_data_has_info_venda_data_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "info_venda.data.hierarquia_de_data"
+			          }
+			        },
+			        "info_venda.data.dia": {
+			          "Target": {
+			            "Entity": "info_venda.data.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "info_venda_data_ano_has_info_venda_data_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.ano": {
+			          "Target": {
+			            "Entity": "info_venda.data.ano"
+			          }
+			        },
+			        "info_venda.data.trimestre": {
+			          "Target": {
+			            "Entity": "info_venda.data.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.ano"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.trimestre"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "info_venda.data.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "info_venda.data.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos"
+			        }
+			      ]
+			    },
+			    "info_venda_data_trimestre_has_info_venda_data_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.trimestre": {
+			          "Target": {
+			            "Entity": "info_venda.data.trimestre"
+			          }
+			        },
+			        "info_venda.data.mê": {
+			          "Target": {
+			            "Entity": "info_venda.data.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.trimestre"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.mê"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "info_venda.data.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "info_venda.data.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "info_venda_data_mê_has_info_venda_data_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "InfoVendas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "info_venda.data.mê": {
+			          "Target": {
+			            "Entity": "info_venda.data.mê"
+			          }
+			        },
+			        "info_venda.data.dia": {
+			          "Target": {
+			            "Entity": "info_venda.data.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.mê"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "info_venda.data.dia"
+			            },
+			            "Object": {
+			              "Role": "info_venda.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "info_venda.data.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "info_venda.data.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

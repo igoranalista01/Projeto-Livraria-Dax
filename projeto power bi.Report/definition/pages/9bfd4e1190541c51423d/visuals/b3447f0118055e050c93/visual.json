@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "b3447f0118055e050c93",
+  "position": {
+    "x": 810.44776119402979,
+    "y": 65.3731343283582,
+    "z": 2000,
+    "height": 165.67164179104478,
+    "width": 249.85074626865671,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "autoSelectVisualType": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Vendas Ebook ALL"
+                }
+              },
+              "queryRef": "Medidas.Vendas Ebook ALL",
+              "nativeQueryRef": "Vendas Ebook ALL"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

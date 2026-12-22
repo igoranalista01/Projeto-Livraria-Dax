@@ -1,0 +1,47 @@
+table Vendedores
+	lineageTag: 17876e84-06b6-41e2-ba7f-4f48aaf454f2
+
+	column Matricula
+		dataType: string
+		lineageTag: a1044cc4-da58-42c0-8562-5d7a688022b0
+		summarizeBy: none
+		sourceColumn: Matricula
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nome
+		dataType: string
+		lineageTag: 95185f1a-48ea-4e4f-9d52-c55c91aceffb
+		summarizeBy: none
+		sourceColumn: Nome
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Percentual Comissao'
+		dataType: string
+		lineageTag: 18840ec5-e1ff-4d67-8ed3-ec2f475a743e
+		summarizeBy: none
+		sourceColumn: Percentual Comissao
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Receita Vendedores' = CALCULATE(SUM(Vendas[Vendas Total]))
+		formatString: #,0.00
+		lineageTag: 407827c9-3a8c-4daf-af15-dfa62adb80ee
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Vendedores = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\Marcelo\Downloads\projeto-dax-livraria-inicial\Inicial\dataset-vendas-livraria.xlsx"), null, true),
+				    Table_4_Table = Fonte{[Item="Table_4",Kind="Table"]}[Data]
+				in
+				    Table_4_Table
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

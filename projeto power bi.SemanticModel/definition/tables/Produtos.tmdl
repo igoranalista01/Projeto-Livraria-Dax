@@ -1,0 +1,83 @@
+table Produtos
+	lineageTag: bd4c8869-b974-4228-bb32-b09a48a8dce5
+
+	column 'Codigo do produto'
+		dataType: string
+		lineageTag: c9b0f76f-b3f8-4acf-be1d-4db45391217f
+		summarizeBy: none
+		sourceColumn: Codigo do produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nome do produto'
+		dataType: string
+		lineageTag: f22ad4c5-11e5-47c9-8fbb-dbce5df35d73
+		summarizeBy: none
+		sourceColumn: Nome do produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Categoria
+		dataType: string
+		lineageTag: 31ba9707-f885-40f9-9b39-b137e4eb382c
+		summarizeBy: none
+		sourceColumn: Categoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tipo
+		dataType: string
+		lineageTag: 24a1e27f-9e0c-48c5-a144-049f8791984f
+		summarizeBy: none
+		sourceColumn: Tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Preco
+		dataType: string
+		lineageTag: 232ceeb1-467d-4280-a320-ac51baeddfcd
+		summarizeBy: none
+		sourceColumn: Preco
+
+		annotation SummarizationSetBy = Automatic
+
+	column Custo
+		dataType: string
+		lineageTag: 4134cfce-cc5c-4b03-86f8-1d2fd0bb92d8
+		summarizeBy: none
+		sourceColumn: Custo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Desconto Preco' =
+			
+			VAR DescontoProduto = Produtos[Preco]*0.5
+			RETURN DescontoProduto
+		lineageTag: 1d1a00a0-92f8-48bd-a1fb-f97cb0075588
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Desconto Preco Funcao' = DIVIDE(Produtos[Preco],2.0 )
+		lineageTag: 8c8debde-ee9c-4eca-9580-43470f173f05
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Produtos = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\Marcelo\Downloads\projeto-dax-livraria-inicial\Inicial\dataset-vendas-livraria.xlsx"), null, true),
+				    Table_3_Table = Fonte{[Item="Table_3",Kind="Table"]}[Data]
+				in
+				    Table_3_Table
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

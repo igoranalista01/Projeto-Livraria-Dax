@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "9bfd4e1190541c51423d",
+  "displayName": "Vendas por Categorias",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

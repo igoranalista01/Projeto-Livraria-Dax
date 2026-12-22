@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e95e9b1e849d8b609dd5",
+  "position": {
+    "x": 810.44776119402979,
+    "y": 65.3731343283582,
+    "z": 1000,
+    "height": 165.67164179104478,
+    "width": 249.85074626865671,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "autoSelectVisualType": true,
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Vendas Total"
+                }
+              },
+              "queryRef": "Medidas.Vendas Total",
+              "nativeQueryRef": "Vendas Total"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

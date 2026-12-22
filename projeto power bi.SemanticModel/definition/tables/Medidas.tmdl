@@ -1,0 +1,286 @@
+table Medidas
+	lineageTag: b6631c47-a98b-4d20-b568-944ddb206c85
+
+	measure 'Margem %' = DIVIDE([Margem],[Vendas Total],0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Margem
+		lineageTag: ba412388-81e6-4431-b441-3f84fc034839
+
+	measure 'Vendas Total' = ```
+			
+			SUMX(
+			    (Vendas),
+			    Vendas[Quantidade]*Vendas[Preco Calculado]
+			    ) 
+			```
+		displayFolder: Vendas
+		lineageTag: ee379796-24fd-4bc4-ba9b-4e492a34f695
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Margem =
+			
+			SUMX(
+			    Vendas,
+			    Vendas[Quantidade]*(Vendas[Preco Calculado] - Vendas[Custo Calculado])
+			)
+		displayFolder: Margem
+		lineageTag: 9e7ab322-1d29-4e99-b146-5fa3bd8a7664
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Receita Liquida' = ```
+			
+			SUMX(
+			    Vendas,
+			    Vendas[Quantidade]*Vendas[Preco Calculado] * (1-0.10)
+			    ) 
+			```
+		isHidden
+		lineageTag: a19d4202-865d-4243-b7ef-2ebe23852ffe
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Vendas Big Data' = ```
+			
+			SUMX(
+			    FILTER(
+			        Vendas, 
+			        RELATED( Produtos[Categoria] ) = "Big Data"
+			    ),
+			        Vendas[Quantidade]
+			)
+			```
+		formatString: #,0.00
+		displayFolder: Vendas Big Data
+		lineageTag: e5b4af3f-4914-4495-8158-474b928ef439
+
+	measure 'Margem Ebook' =
+			
+			SUMX(
+			    FILTER(
+			        Vendas,
+			        RELATED(Produtos[Tipo]) = "Ebook"
+			    ),
+			    Vendas[Quantidade]*(Vendas[Preco Calculado] - Vendas[Custo Calculado])
+			)
+		displayFolder: Margem Ebook
+		lineageTag: 36fb5721-5d5a-4757-a785-1015e3f4e74d
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem Ebook %' =
+			
+			DIVIDE([Margem Ebook],[Vendas Big Data],0)
+		displayFolder: Margem Ebook
+		lineageTag: b3f0705a-fc68-4a7d-9a27-9fc5dfbba145
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Vendas Ebook ALL' = ```
+			
+			SUMX(
+			    FILTER(
+			        ALL(Vendas),
+			        RELATED(Produtos[Tipo]) = "Ebook"
+			    ),
+			    Vendas[Quantidade]*Vendas[Preco Calculado]
+			) 
+			```
+		displayFolder: Vendas Ebook
+		lineageTag: 896ca227-2190-46bb-9e79-6f1339f68fa2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem Ebook ALL' =
+			
+			SUMX(
+			    FILTER(
+			        ALL(Vendas),
+			        RELATED(Produtos[Tipo]) = "Ebook"
+			    ),
+			    Vendas[Quantidade]*(Vendas[Preco Calculado] - Vendas[Custo Calculado])
+			)
+		displayFolder: Margem Ebook
+		lineageTag: d6351ee7-13b8-426c-bd2f-02c4b2e043f8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem Ebook % ALL' =
+			
+			DIVIDE([Margem Ebook ALL],[Vendas Ebook ALL],0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Margem Ebook
+		lineageTag: 56c23e14-2022-440e-9b4a-5d09211f5197
+
+	measure 'Vendas Big Data ALL' = ```
+			
+			SUMX(
+			    FILTER(
+			        ALL(Vendas), 
+			        RELATED( Produtos[Categoria] ) = "Big Data"
+			    ),
+			        Vendas[Quantidade]
+			)
+			```
+		formatString: 0
+		displayFolder: Vendas Big Data
+		lineageTag: 650c59c8-6d24-4058-b244-a719f4a06984
+
+	measure 'Vendas David' = ```
+			
+			SUMX(
+			    FILTER(
+			        Vendas,
+			        RELATED(Vendedores[Nome]) = "David Neves"
+			    ),
+			    Vendas[Quantidade]*Vendas[Preco Calculado]
+			) 
+			```
+		displayFolder: David
+		lineageTag: db09ccc3-3d79-4882-afe2-779cd2cf273e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem David' =
+			
+			SUMX(
+			    FILTER(
+			        Vendas,
+			        RELATED(Vendedores[Nome]) = "David Neves"
+			    ),
+			    Vendas[Quantidade]*(Vendas[Preco Calculado] - Vendas[Custo Calculado])
+			)
+		displayFolder: David
+		lineageTag: 699b5296-000d-45d5-a467-805471f4a1b7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem David %' =
+			
+			DIVIDE([Margem David],[Vendas David],0)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: David
+		lineageTag: 70bc5663-b6da-4fb3-8f04-52674bf0a697
+
+	measure 'Vendas David CALCULATE' =
+			
+			CALCULATE(
+			    [Vendas Total],
+			    Vendedores[Nome] = "David Neves"
+			)
+		displayFolder: David
+		lineageTag: 1835f608-d319-4ae4-a6ca-92239d12282e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem David CALCULATE' =
+			
+			CALCULATE(
+			    [Margem],
+			    Vendedores[Nome] = "David Neves"
+			)
+		displayFolder: David
+		lineageTag: 69ddc217-d8c8-4313-a563-350ee9c34459
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Margem David % CALCULATE' =
+			
+			CALCULATE(
+			    [Margem %],
+			    Vendedores[Nome] = "David Neves"
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: David
+		lineageTag: d47f4bf6-a0bd-4441-99ea-d6e482d3550e
+
+	measure 'Vendas Data Analytics e Data Visualization' = ```
+			
+			CALCULATE (
+			    [Vendas Total],
+			FILTER (
+			        Vendas,
+			        RELATED(Produtos[Categoria]) = "Data Analytics" || RELATED(Produtos[Categoria]) = "Data Visualization"
+			        )
+			)
+			
+			```
+		lineageTag: 0f7747f4-1def-4854-be3d-2452dd8315fb
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Vendas TOTALYTD' =
+			
+			TOTALYTD(
+			    [Vendas Total],
+			    'Tabela Calendário'[Date]
+			)
+		displayFolder: Medias Date
+		lineageTag: b5cab66e-58e1-4be9-9533-16cb69fbedac
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Periodo Anterior' =
+			
+			CALCULATE(
+			    [Vendas Total],
+			    SAMEPERIODLASTYEAR(
+			        'Tabela Calendário'[Date]
+			    )
+			)
+		displayFolder: Medias Date
+		lineageTag: 519a86d1-e30c-4442-b0af-62bf8d76c9c9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'YoY %' =
+			
+			
+			DIVIDE(
+			    [Vendas Total] - [Periodo Anterior],
+			    [Periodo Anterior]
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: Medias Date
+		lineageTag: 1aca2fad-4e52-4d12-be13-07c60f256df9
+
+	measure 'Faturamento Total' = ```
+			
+			SUMX(
+			    ALL(Vendas),
+			    Vendas[Quantidade]*Vendas[Preco Calculado]
+			    ) 
+			```
+		lineageTag: e9b01e79-50ea-4fa2-b2ee-be9c9a78afc0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Lucro (margem)' =
+			
+			SUMX(
+			    ALL(Vendas),
+			    Vendas[Quantidade]*(Vendas[Preco Calculado] - Vendas[Custo Calculado])
+			)
+		lineageTag: ad7fad97-81a4-48b9-b3f3-195927b37ade
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column
+		isHidden
+		formatString: 0
+		lineageTag: 8928af07-24f1-4560-a1ca-042450333e51
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medidas = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = b5df087e85ad4a2aa2f424128da37ecc
+
+	annotation 436ba87b-9c83-4389-a31b-ebd06a36be98 = {"Expression":""}
+

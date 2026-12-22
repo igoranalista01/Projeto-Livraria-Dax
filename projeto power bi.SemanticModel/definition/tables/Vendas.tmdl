@@ -1,0 +1,65 @@
+table Vendas
+	lineageTag: 6dca8fcd-f5e0-4d2f-acf2-8b719577778e
+
+	column Numero
+		dataType: string
+		lineageTag: f02901a5-e7af-4dbb-a0f4-7199f31f9096
+		summarizeBy: none
+		sourceColumn: Numero
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Codigo do produto'
+		dataType: string
+		lineageTag: b695367f-e0df-4011-bae7-f3aef186b77d
+		summarizeBy: none
+		sourceColumn: Codigo do produto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantidade
+		dataType: int64
+		formatString: 0
+		lineageTag: 1dcdca4d-00fa-4fd2-92f9-39c9f27071e3
+		summarizeBy: sum
+		sourceColumn: Quantidade
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Preco Calculado' = RELATED(Produtos[Preco])
+		lineageTag: 1bef87c0-3d9e-4980-a387-edc35227adee
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Custo Calculado' = RELATED(Produtos[Custo])
+		lineageTag: f3d955ca-146c-4646-8f1a-49864b5f0aaa
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vendas Total' = ```
+			(Vendas[Quantidade] * Vendas[Preco Calculado]) 
+			```
+		lineageTag: 625ff91b-0ef3-48fc-9faf-92c150f1bef0
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Vendas = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\Marcelo\Downloads\projeto-dax-livraria-inicial\Inicial\dataset-vendas-livraria.xlsx"), null, true),
+				    Table_1_Table = Fonte{[Item="Table_1",Kind="Table"]}[Data]
+				in
+				    Table_1_Table
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

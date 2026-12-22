@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "ceb6420cd4043e795008",
+  "position": {
+    "x": 22.388059701492537,
+    "y": 93.134328358208947,
+    "z": 0,
+    "height": 78.805970149253724,
+    "width": 160.29850746268656,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Vendas Big Data"
+                }
+              },
+              "queryRef": "Medidas.Vendas Big Data",
+              "nativeQueryRef": "Vendas Big Data"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

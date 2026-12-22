@@ -1,0 +1,21 @@
+relationship AutoDetected_8bb17c04-9a70-4362-a454-0e0d590a894d
+	fromColumn: Vendas.Numero
+	toColumn: InfoVendas.Numero
+
+relationship AutoDetected_2d887d65-1894-4d2d-b1d3-34a6e6e46993
+	fromColumn: Vendas.'Codigo do produto'
+	toColumn: Produtos.'Codigo do produto'
+
+relationship AutoDetected_798275bd-becb-481a-b6d9-6644942d4370
+	fromColumn: InfoVendas.Matricula
+	toColumn: Vendedores.Matricula
+
+relationship 43d7be34-27d3-43b9-accd-aa2a26624b7d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Tabela Calendário'.Date
+	toColumn: LocalDateTable_a92fecd6-52d4-47dc-80db-54918cdc5bce.Date
+
+relationship a55cbeaf-f54c-6873-a38e-31087fed818b
+	fromColumn: InfoVendas.Data
+	toColumn: 'Tabela Calendário'.Date
+
